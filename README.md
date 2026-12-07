@@ -52,6 +52,20 @@
 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | [PR #3581](https://github.com/BurntSushi/ripgrep/pull/3581) — fixed a long-standing `-g`/`--glob` override bug (issue #1764) |
 | [ether/etherpad-lite](https://github.com/ether/etherpad-lite) | [PR #8410](https://github.com/ether/etherpad-lite/pull/8410) — fixed issue #8382 |
 | [openstreetmap/iD](https://github.com/openstreetmap/iD) | [PR #13110](https://github.com/openstreetmap/iD/pull/13110) — fixed issue #8362 |
+| [microsoft/edge-ai](https://github.com/microsoft/edge-ai) | [PR #940](https://github.com/microsoft/edge-ai/pull/940) — added bicep-lint npm script and fixed stale lint references |
+| [microsoft/openvmm](https://github.com/microsoft/openvmm) | [PR #5291](https://github.com/microsoft/openvmm/pull/5291) — close descriptor when `fdopendir` fails in `DirectoryEnumerator::new` |
+| [microsoft/nvx](https://github.com/microsoft/nvx) | [PR #952](https://github.com/microsoft/nvx/pull/952) — fixed mutants summarize miscounting shards |
+| [microsoft/nvx](https://github.com/microsoft/nvx) | [PR #719](https://github.com/microsoft/nvx/pull/719) — named file modes of Linux platform primitives |
+| [microsoft/hve-core](https://github.com/microsoft/hve-core) | [PR #3244](https://github.com/microsoft/hve-core/pull/3244) — updated dependency-review trigger docs |
+| [NVIDIA/nodewright](https://github.com/NVIDIA/nodewright) | [PR #971](https://github.com/NVIDIA/nodewright/pull/971) — documented per-NodeWright Node conditions |
+| [ether/etherpad](https://github.com/ether/etherpad) | [PR #8497](https://github.com/ether/etherpad/pull/8497) — fixed PadPage socket listeners accumulating on pads update |
+| [atuinsh/atuin](https://github.com/atuinsh/atuin) | [PR #4619](https://github.com/atuinsh/atuin/pull/4619) — propagate outer terminal pixel size to inner PTY |
+| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | [PR #3582](https://github.com/BurntSushi/ripgrep/pull/3582) — added concise Debug impl for `GlobSet` |
+| [Devlaner/devlane](https://github.com/Devlaner/devlane) | [PR #278](https://github.com/Devlaner/devlane/pull/278) — email notifications for issue events (#202) |
+| [opennookorg/screenshot-studio](https://github.com/opennookorg/screenshot-studio) | [PR #98](https://github.com/opennookorg/screenshot-studio/pull/98) — local fallback for R2 assets |
+| [SAPTARSHI-coder/EaseMotion-css](https://github.com/SAPTARSHI-coder/EaseMotion-css) | [PR #55635](https://github.com/SAPTARSHI-coder/EaseMotion-css/pull/55635) — fixed social icons overflow on small screens |
+| [SAPTARSHI-coder/EaseMotion-css](https://github.com/SAPTARSHI-coder/EaseMotion-css) | [PR #53713](https://github.com/SAPTARSHI-coder/EaseMotion-css/pull/53713) — added animated slide-in side drawer component |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | [PR #120267](https://github.com/firstcontributions/first-contributions/pull/120267) |
 
 ---
 
