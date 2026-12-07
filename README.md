@@ -44,14 +44,8 @@
 
 | Project | Contribution |
 |---|---|
-| [microsoft/vscode](https://github.com/microsoft/vscode) | [PR #345029](https://github.com/microsoft/vscode/pull/345029) |
 | [microsoft/edge-ai](https://github.com/microsoft/edge-ai) | [PR #912](https://github.com/microsoft/edge-ai/pull/912) — fixed missing release-profile config across 5 crates |
-| [grafana/mimir](https://github.com/grafana/mimir) | [PR #17072](https://github.com/grafana/mimir/pull/17072) — fixed issue #15917 |
-| [grafana/x-ray-datasource](https://github.com/grafana/x-ray-datasource) | [PR #743](https://github.com/grafana/x-ray-datasource/pull/743) — fixed issue #635 |
-| [sveltejs/svelte.dev](https://github.com/sveltejs/svelte.dev) | [PR #2319](https://github.com/sveltejs/svelte.dev/pull/2319) — fixed issue #1954 |
-| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | [PR #3581](https://github.com/BurntSushi/ripgrep/pull/3581) — fixed a long-standing `-g`/`--glob` override bug (issue #1764) |
 | [ether/etherpad-lite](https://github.com/ether/etherpad-lite) | [PR #8410](https://github.com/ether/etherpad-lite/pull/8410) — fixed issue #8382 |
-| [openstreetmap/iD](https://github.com/openstreetmap/iD) | [PR #13110](https://github.com/openstreetmap/iD/pull/13110) — fixed issue #8362 |
 | [microsoft/edge-ai](https://github.com/microsoft/edge-ai) | [PR #940](https://github.com/microsoft/edge-ai/pull/940) — added bicep-lint npm script and fixed stale lint references |
 | [microsoft/openvmm](https://github.com/microsoft/openvmm) | [PR #5291](https://github.com/microsoft/openvmm/pull/5291) — close descriptor when `fdopendir` fails in `DirectoryEnumerator::new` |
 | [microsoft/nvx](https://github.com/microsoft/nvx) | [PR #952](https://github.com/microsoft/nvx/pull/952) — fixed mutants summarize miscounting shards |
